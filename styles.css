@@ -31,7 +31,7 @@ h1 { margin-bottom: 3px; font: 700 27px 'Manrope', Arial, sans-serif; letter-spa
 .status-dot { width: 7px; height: 7px; background: #39a887; border-radius: 50%; }
 .summary-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .summary-card { min-height: 145px; padding: 19px 21px; border: 1px solid #e9edf3; border-radius: 11px; background: var(--white); box-shadow: var(--shadow); }
-.card-top { display: flex; justify-content: space-between; align-items: center; }
+.card-top { min-height: 27px; display: flex; justify-content: space-between; align-items: center; }
 .card-label { color: #69778b; font-size: 11px; font-weight: 600; }
 .metric-icon { width: 27px; height: 27px; display: grid; place-items: center; border-radius: 8px; font-size: 16px; font-weight: 700; }
 .income-icon { color: var(--green); background: #eaf7f2; }.expense-icon { color: var(--red); background: #fff0ef; }.balance-icon { color: #536b9a; background: #eef2fb; }
@@ -39,6 +39,7 @@ h1 { margin-bottom: 3px; font: 700 27px 'Manrope', Arial, sans-serif; letter-spa
 .metric-value.negative-balance { color: var(--red); }
 .currency-totals { display: grid; gap: 2px; font-size: 16px; letter-spacing: -.2px; }
 .currency-total-line { display: flex; justify-content: space-between; gap: 8px; }
+.currency-total-line > span:last-child { text-align: right; }
 .currency-total-code { color: #8792a2; font: 600 9px 'DM Sans', Arial, sans-serif; letter-spacing: .4px; }
 .metric-hint { margin: 0; color: #a0a9b7; font-size: 10px; }
 .content-grid { display: grid; grid-template-columns: minmax(285px, .83fr) minmax(0, 1.65fr); gap: 16px; margin-top: 18px; align-items: start; }
@@ -63,7 +64,7 @@ input:focus, select:focus { border-color: #8fa1bf; box-shadow: 0 0 0 3px #536b9a
 .field-error:not(:empty) { margin-top: 4px; }
 input[aria-invalid="true"] { border-color: #c65b61; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; margin-top: 14px; }
-.amount-entry { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(70px, .9fr); gap: 9px; }
+.amount-entry { display: grid; grid-template-columns: minmax(0, 1fr); gap: 9px; }
 .currency-select-wrap { position: relative; min-width: 0; }
 .currency-select-wrap::after { position: absolute; top: 11px; right: 10px; color: #77859a; content: '▾'; pointer-events: none; font-size: 11px; }
 .currency-select-wrap select { width: 100%; padding-right: 23px; appearance: none; }
@@ -123,7 +124,7 @@ footer span:first-child { color: #718097; font-weight: 700; }
   .metric-value { margin: 7px 0 0; font-size: 21px; }
   .currency-totals { font-size: 14px; }
   .metric-hint { display: none; }
-  .card-top { float: right; gap: 10px; height: 36px; }
+  .card-top { gap: 10px; }
   .history-heading { padding: 17px 15px 0; }
   th { padding: 9px 8px; }
   th:first-child, td:first-child { padding-left: 12px; }
